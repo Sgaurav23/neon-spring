@@ -7,7 +7,7 @@ import java.util.*;
 import com.example.demo.model.Message;
 import com.example.demo.service.MessageService;
 
-@CrossOrigin(origins = {"http://localhost:5000", "http://localhost:5173"}) // Allow express, React 
+@CrossOrigin(origins = {"https://blackberry-ovel.onrender.com", "https://chat-famaly.netlify.app"}) // Allow express, React 
 @RestController
 @RequestMapping("/api/messages")
 public class MessageController {
